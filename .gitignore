@@ -39,3 +39,11 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+!android/app/
+!android/app/src/
+!android/app/src/main/
+!android/app/src/main/java/
+!android/app/src/main/java/com/
+!android/app/src/main/java/com/anonymous/
+
+/src/assets/whisper-tiny-pt/
