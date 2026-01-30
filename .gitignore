@@ -38,12 +38,26 @@ yarn-error.*
 
 # generated native folders
 /ios
-/android
+# Ignore everything in android
+android/*
+
+# Allow only the native module source
 !android/app/
+android/app/*
+
 !android/app/src/
+android/app/src/*
+
 !android/app/src/main/
+android/app/src/main/*
+
 !android/app/src/main/java/
+android/app/src/main/java/*
+
 !android/app/src/main/java/com/
+android/app/src/main/java/com/*
+
 !android/app/src/main/java/com/anonymous/
+!android/app/src/main/java/com/anonymous/**
 
 /src/assets/whisper-tiny-pt/
